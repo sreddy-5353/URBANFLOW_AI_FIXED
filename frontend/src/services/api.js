@@ -1,4 +1,4 @@
-const BASE_URL = "http://localhost:8000/api";
+const BASE_URL = "https://urbanflow-ai-fixed.onrender.com";
 
 async function request(endpoint, options = {}) {
   const token = localStorage.getItem("token");
